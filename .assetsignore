@@ -1,8 +1,0 @@
-.git
-.gitignore
-.nojekyll
-.assetsignore
-node_modules
-wrangler.jsonc
-.wrangler
-README.md
