@@ -1,0 +1,6 @@
+{
+  // Sitio estático de los cómics de El Sauz en Cloudflare (se publica solo con cada cambio en main)
+  "name": "el-sauz",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./", "not_found_handling": "404-page" }
+}
