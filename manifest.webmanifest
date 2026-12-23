@@ -1,0 +1,18 @@
+{
+  "name": "El Sauz · cómics",
+  "short_name": "El Sauz",
+  "description": "Tres cómics sobre un grupo de ahorro, para leer viñeta por viñeta en el celular.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#F2EADC",
+  "theme_color": "#5E1424",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
