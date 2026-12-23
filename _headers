@@ -1,8 +1,10 @@
 /img/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
 /pdf/*
-  Cache-Control: public, max-age=86400
-/*.webp
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/blink-*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
+/tapa-*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=604800
 /shantell.woff2
   Cache-Control: public, max-age=2592000
