@@ -73,7 +73,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   </header>
   <div class="cards" id="cards"></div>
   <p class="home-note">Cada uno se entiende solo; leídos en orden, se completan.</p>
-  <p class="tip" id="iosTip" hidden>En iPhone, para verlo en pantalla completa: toca el botón <b>Compartir</b> (el cuadro con la flecha) y elige <b>Agregar a inicio</b>. Luego ábrelo desde el ícono.</p>
+  <p class="tip" id="iosTip" hidden>En iPhone se ve en pantalla completa si lo abres en Safari, tocas <b>Compartir</b> (el cuadro con la flecha) y eliges <b>Agregar a inicio</b>. Después ábrelo desde el ícono.</p>
   <footer class="home-foot">
     <p><strong>Cosecha Colectiva</strong> · <a href="https://cosechacolectiva.org">cosechacolectiva.org</a></p>
     <p>Ilustraciones generadas con inteligencia artificial a partir de guiones de Cosecha Colectiva.</p>
@@ -102,6 +102,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 #ttl b{display:none}
 #ttl span{display:block;font-size:12px;line-height:1.2;text-align:center}
 #prog{position:absolute;left:calc(52px + env(safe-area-inset-left));right:0;top:0}
+.end .in{max-width:760px}
+.mz{grid-template-columns:1fr 1fr}
+.cmp{grid-template-columns:1fr 1fr}
 }
 #stage{flex:1;position:relative;overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .beat{position:absolute;inset:0;animation:bin .32s ease-out both}
@@ -176,7 +179,7 @@ svg.fxs circle{fill:#cfe3f2;stroke:#5c7f99;stroke-width:1;animation:drop 1.6s ea
 .cmp .cl div:last-child{background:var(--cap);color:#221E1A;font-weight:650}
 .cmp .cl small{display:block;font-size:11.5px;color:var(--ui2);font-weight:600}
 .cmp .cl div:last-child small{color:#5a4a1e}
-.cyc{width:100%;height:auto;display:block}
+.cyc{width:100%;max-width:460px;height:auto;display:block;margin:0 auto}
 .cyc text{font:700 15px Shantell,system-ui;fill:#221E1A}
 .cart{background:#fff;border:2px solid #CFC6BA;border-radius:6px;padding:18px 16px 8px;position:relative;margin:14px 0}
 .cart p{font:600 19px/1.3 Shantell,system-ui;margin:0 0 14px;opacity:0;animation:typ .4s ease-out both}
